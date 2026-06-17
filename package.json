@@ -1,0 +1,28 @@
+{
+  "name": "grimoire-index",
+  "version": "0.1.0",
+  "description": "Sovereign knowledge forge — entity-centric knowledge graph meets self-hosted mining infrastructure",
+  "main": "core/index.js",
+  "scripts": {
+    "start":   "node core/index.js",
+    "console": "node console/index.js",
+    "test":    "node --test"
+  },
+  "dependencies": {
+    "express":   "^4.18.2",
+    "jsonwebtoken": "^9.0.0",
+    "axios":     "^1.6.0",
+    "pg":        "^8.11.0",
+    "bcrypt":    "^5.1.0",
+    "blessed":   "^0.1.81"
+  },
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url":  "https://github.com/5mil/grimoire-index"
+  },
+  "keywords": [
+    "mining", "knowledge-graph", "stratum", "nocobase",
+    "digibyte", "self-hosted", "pool", "governance", "reputation"
+  ]
+}
